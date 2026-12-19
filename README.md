@@ -1,4 +1,4 @@
-# officehours
+# office-hours
 
 ---------
 
